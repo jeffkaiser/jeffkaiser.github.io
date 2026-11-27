@@ -1,7 +1,14 @@
 title: Jeff Kaiser
-description: Jeff Kaiser has a wide-ranging background as an interdisciplinary creative practitioner who authors, develops, and uses his own software and hardware.
+description: Jeff Kaiser is a musician, media technologist, and scholar, and Professor of Music Technology and Composition at the University of Central Missouri.
 show_downloads: false
 google_analytics:
 theme: jekyll-theme-minimal
 github:
   is_project_page: false
+
+# Photo used when the page is shared on social media or in messages
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/jeff-kaiser.jpg
