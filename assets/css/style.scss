@@ -1,0 +1,198 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* ==========================================================================
+   Jeff Kaiser — custom styles layered over jekyll-theme-minimal
+   To change the look, edit the color variables just below.
+   ========================================================================== */
+
+:root {
+  --bg:          #faf8f5;   /* page background (warm off-white) */
+  --surface:     #ffffff;   /* buttons and cards */
+  --text:        #1f2328;   /* main text */
+  --muted:       #5f6670;   /* secondary text */
+  --rule:        #e6e1d9;   /* thin dividing lines */
+  --accent:      #0e6b6b;   /* links and section labels (deep teal) */
+  --accent-soft: #e3f0ef;   /* hover background */
+}
+
+/* ---- Base ---------------------------------------------------------------- */
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 400 17px/1.65 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text);
+  font-family: inherit;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover, a:focus {
+  color: var(--accent);
+  font-weight: inherit;          /* the theme bolds links on hover; this stops the jump */
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+p { margin: 0 0 14px; }
+
+/* ---- Layout: one centered column instead of the theme's sidebar ---------- */
+
+.wrapper {
+  width: auto;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 64px 24px 40px;
+}
+
+.wrapper > header { display: none; }   /* title now lives in the page itself */
+
+section,
+footer {
+  float: none;
+  position: static;
+  width: auto;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---- Hero: photo, name, bio --------------------------------------------- */
+
+.hero {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+img.headshot {
+  width: 176px;
+  height: 176px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--surface);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.10);
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  margin: 20px 0 16px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: var(--muted);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a.button {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+a.button:hover, a.button:focus {
+  text-decoration: none;
+  filter: brightness(1.1);
+}
+
+/* ---- Section labels ------------------------------------------------------ */
+
+section h2 {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin: 48px 0 4px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+section h2 + p { color: var(--muted); margin-top: 12px; }
+
+/* ---- Link lists ---------------------------------------------------------- */
+
+section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+section li {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--rule);
+  color: var(--muted);
+}
+
+section li:last-child { border-bottom: 0; }
+
+section li a { font-weight: 600; }
+
+/* ---- Social links as round-edged buttons -------------------------------- */
+
+.pills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.pills li {
+  padding: 0;
+  border: 0;
+}
+
+.pills a {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--surface);
+  font-weight: 500;
+}
+
+.pills a:hover, .pills a:focus {
+  text-decoration: none;
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* ---- Footer -------------------------------------------------------------- */
+
+footer {
+  margin-top: 64px;
+  text-align: center;
+}
+
+footer p, footer a { color: var(--muted); }
+
+/* ---- Phones -------------------------------------------------------------- */
+
+@media screen and (max-width: 480px) {
+  body { font-size: 16px; }
+  .wrapper { padding: 40px 20px 32px; }
+  .hero h1 { font-size: 34px; }
+  .hero p { font-size: 17px; }
+  img.headshot { width: 144px; height: 144px; }
+}
