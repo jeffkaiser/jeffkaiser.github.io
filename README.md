@@ -1,3 +1,5 @@
+<div role="main" markdown="1">
+
 <div class="hero" markdown="1">
 
 ![Jeff Kaiser](/assets/jeff-kaiser.jpg){: .headshot}
@@ -59,5 +61,7 @@ All of my Max software is free to download, with an optional tip jar.
 - [Facebook](https://www.facebook.com/jeffkaisermusic){:target="_blank"}
 - [LinkedIn](https://www.linkedin.com/in/jkais/){:target="_blank"}
 - [X (Twitter)](https://twitter.com/jkais){:target="_blank"}
+
+</div>
 
 </div>
