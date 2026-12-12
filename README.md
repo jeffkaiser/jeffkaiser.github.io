@@ -6,7 +6,7 @@
 
 # Jeff Kaiser
 
-Jeff Kaiser is a musician, media technologist, and scholar. He serves as Professor of Music Technology and Composition at the University of Central Missouri. His work spans experimental and machine improvisation, generative systems, spatial audio, and live looping, much of it realized through software and hardware he designs himself. He has released more than sixty full-length recordings and directs the MOXsonic festival. He also founded Technophony®, an independent label, studio, and publisher.
+Jeff Kaiser is a musician, technologist, scholar, trumpet player, composer and conductor creating experimental, interactive, live electronic music worldwide. He serves as Professor of Music Technology and Composition at the University of Central Missouri. His work spans experimental and machine improvisation, generative systems, spatial audio, and live looping, much of it realized through software and hardware he designs himself. He has released more than sixty full-length recordings and directs the MOXsonic festival. He also founded Technophony®, an independent label, studio, and publisher.
 
 [Visit JeffKaiser.com](https://jeffkaiser.com/){: .button target="_blank"}
 
