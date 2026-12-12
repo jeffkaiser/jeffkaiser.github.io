@@ -44,6 +44,8 @@ All of my software is free to download, with an optional way to [support my work
 ## Writing and Research
 
 - [Scholarship](https://jeffkaiser.com/scholarship/){:target="_blank"}
+- [Google Scholar](https://scholar.google.com/citations?user=bZJVpG4AAAAJ){:target="_blank"}
+- [Academia.edu](https://ucmo.academia.edu/JeffKaiser){:target="_blank"}
 - [ResearchGate](https://www.researchgate.net/profile/Jeff-Kaiser){:target="_blank"}
 - [*Building Live Loopers in Max*](https://technophony.com/building-live-loopers-in-max/){:target="_blank"} (with Gregory Taylor)
 - [Why Reaper: Music Technology Resources and Pedagogy](https://whyreaper.com/){:target="_blank"}
